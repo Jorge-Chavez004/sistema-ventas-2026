@@ -2,3 +2,6 @@ fastapi
 uvicorn[standard]
 pandas
 openpyxl
+google-auth
+requests
+python-dotenv
